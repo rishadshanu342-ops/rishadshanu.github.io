@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Hero</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    <div class="lightning left"></div>
+    <div class="lightning right"></div>
+
+    <div class="container">
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Project</a></li>
+                    <li><a href="#">Posters</a></li>
+                    <li><a href="#">Art</a></li>
+                </ul>
+            </nav>
+            <button class="resume-btn">
+                <i class="fa-solid fa-file-arrow-down"></i>
+                <span>Download<br>Resume</span>
+            </button>
+        </header>
+
+        <main class="hero">
+            <div class="hero-content">
+                <p class="greeting">Hey, I am <span class="highlight">Rishad</span></p>
+                <h1 class="title">UIUX DESIGNER</h1>
+                <p class="description">I design functional, scalable, and user-centric products with business impact from research to delivery.</p>
+                <button class="cta-btn">Open to Work</button>
+            </div>
+            
+            <div class="hero-image-container">
+                <div class="circles">
+                    <div class="circle circle-1"></div>
+                    <div class="circle circle-2"></div>
+                    <div class="circle circle-3"></div>
+                    <div class="circle circle-4"></div>
+                </div>
+                
+                <!-- Floating Tool Icons -->
+                <div class="icon-floating figma">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" alt="Figma">
+                </div>
+                <div class="icon-floating ps">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg" alt="Photoshop">
+                </div>
+                <div class="icon-floating canva">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Canva_icon_2021.svg" alt="Canva">
+                </div>
+                <div class="icon-floating capcut">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/2/21/CapCut_logo.svg" alt="Capcut" style="filter: invert(1);">
+                </div>
+                
+                <!-- Use a generic profile image since we don't have the original -->
+                <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=2608&auto=format&fit=crop" alt="Rishad" class="profile-img">
+            </div>
+        </main>
+
+        <section class="about-section">
+            <div class="about-header">
+                <div class="grid-overlay"></div>
+                <h2>ABOUT ME</h2>
+                <p>I design user-first digital products from discovery to testing,<br>owning every step of the design process.</p>
+            </div>
+
+            <div class="about-cards">
+                <!-- Card 1 -->
+                <div class="about-card contact-card">
+                    <h3>MUHAMMED RISHAD KM</h3>
+                    <div class="contact-info">
+                        <p><span class="icon-circle"><i class="fa-solid fa-phone"></i></span> +91 944 715 6342</p>
+                        <p><span class="icon-circle"><i class="fa-regular fa-envelope"></i></span> rishadshanu342@gmail.com</p>
+                        <p><span class="icon-circle"><i class="fa-brands fa-linkedin-in"></i></span> <span style="text-decoration: underline;">linkedin.com/in/mhd-rishad-km</span></p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="about-card skills-card">
+                    <h3>SKILL</h3>
+                    <div class="skills-grid">
+                        <ul>
+                            <li>Wireframing</li>
+                            <li>User flow Design</li>
+                            <li>User Research</li>
+                            <li>Video Editing</li>
+                        </ul>
+                        <ul>
+                            <li>Prototyping</li>
+                            <li>Responsive Design</li>
+                            <li>Usability Testing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="about-card education-card">
+                    <h3>EDUCATION</h3>
+                    <div class="education-item">
+                        <div class="edu-left">
+                            <span class="uni">Bharathiar University</span>
+                            <span class="degree">MSc Computer Science</span>
+                            <span class="college">Nilgiri College of Arts and Science</span>
+                        </div>
+                        <div class="edu-right">
+                            <span class="year">2024 -2026</span>
+                        </div>
+                    </div>
+                    <div class="education-item">
+                        <div class="edu-left">
+                            <span class="uni">Bharathiar University</span>
+                            <span class="degree">BSc Computer Science</span>
+                            <span class="college">Nilgiri College of Arts and Science</span>
+                        </div>
+                        <div class="edu-right">
+                            <span class="year">2021 -2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="about-card experience-card">
+                    <h3>EXPERIENCE</h3>
+                    <div class="experience-item">
+                        <h4>UI/UX DESIGNER <span class="company">at Buffer Bytes Technologies</span></h4>
+                        <p>Assisted in designing user-centered interfaces for web and mobile applications through wireframing, prototyping, and usability improvements using Figma. Collaborated with team members to translate requirements into intuitive design solutions, conducted basic user research, and contributed to enhancing overall user experience and visual consistency.</p>
+                    </div>
+                </div>
+                
+                <!-- Tools -->
+                <div class="about-card tools-card" style="grid-column: 1 / -1; text-align: center; padding: 2.5rem 2rem;">
+                    <h3>TOOLS</h3>
+                    <div class="tools-icons-row" style="display: flex; justify-content: center; align-items: center; gap: 2.5rem; margin-top: 1rem;">
+                        <div class="tool-icon-img" style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;"><img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" alt="Figma" style="max-width: 100%; max-height: 100%; object-fit: contain;"></div>
+                        <div class="tool-icon-img" style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;"><img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg" alt="Photoshop" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px;"></div>
+                        <div class="tool-icon-img" style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; background: white; border-radius: 50%; padding: 8px;"><img src="https://upload.wikimedia.org/wikipedia/en/2/21/CapCut_logo.svg" alt="Capcut" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: invert(1);"></div>
+                        <div class="tool-icon-img" style="width: 55px; height: 55px; display: flex; align-items: center; justify-content: center; background: #00c4cc; border-radius: 50%; padding: 10px;"><img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Canva_icon_2021.svg" alt="Canva" style="max-width: 100%; max-height: 100%; object-fit: contain;"></div>
+                        <div class="tool-icon-img" style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; background: #ffffff; border-radius: 50%; padding: 8px;"><img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" alt="ChatGPT" style="max-width: 100%; max-height: 100%; object-fit: contain;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section" id="projects">
+            <div class="section-title-block">
+                <h2>ALL PROJECTS</h2>
+                <p>I design functional, scalable, and user-centric products<br>with business impact from research to delivery.</p>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=800&auto=format&fit=crop" alt="Multi-Tenant LMS" class="project-img">
+                    <div class="project-overlay">
+                        <h4>Multi-Tenant (LMS) White Labelling (SaaS)</h4>
+                        <a href="#" class="view-project-link">View Project</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" alt="Website Design" class="project-img">
+                    <div class="project-overlay">
+                        <h4>Website Design</h4>
+                        <a href="#" class="view-project-link">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Poster Design Section -->
+        <section class="posters-section" id="posters">
+            <div class="section-title-block">
+                <h2>POSTER DESIGN</h2>
+            </div>
+            
+            <div class="posters-grid">
+                <div class="poster-card">
+                    <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?q=80&w=600&auto=format&fit=crop" alt="Happy Easter Blue">
+                </div>
+                <div class="poster-card">
+                    <img src="https://images.unsplash.com/photo-1527661591475-527312dd65f5?q=80&w=600&auto=format&fit=crop" alt="Special Soda Lime">
+                </div>
+                <div class="poster-card">
+                    <img src="https://images.unsplash.com/photo-1522336572468-97b06e8ef143?q=80&w=600&auto=format&fit=crop" alt="Happy Easter Nest">
+                </div>
+                <div class="poster-card">
+                    <img src="https://images.unsplash.com/photo-1618401471353-b98aedd07871?q=80&w=600&auto=format&fit=crop" alt="Coding Poster">
+                </div>
+                <div class="poster-card">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop" alt="Developer Boy">
+                </div>
+                <div class="poster-card">
+                    <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?q=80&w=600&auto=format&fit=crop" alt="Eid Mubarak">
+                </div>
+            </div>
+        </section>
+
+        <!-- Art Works Section -->
+        <section class="artworks-section" id="art">
+            <div class="section-title-block">
+                <h2>ART WORKS</h2>
+            </div>
+            
+            <div class="artworks-grid row-1">
+                <div class="artwork-card">
+                    <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?q=80&w=600&auto=format&fit=crop" alt="Sketch 1">
+                </div>
+                <div class="artwork-card">
+                    <img src="https://images.unsplash.com/photo-1579783928621-7a13d66a62d1?q=80&w=600&auto=format&fit=crop" alt="Sketch 2">
+                </div>
+                <div class="artwork-card">
+                    <img src="https://images.unsplash.com/photo-1580136579312-94651dfd596d?q=80&w=600&auto=format&fit=crop" alt="Sketch 3">
+                </div>
+            </div>
+            <div class="artworks-grid row-2">
+                <div class="artwork-card">
+                    <img src="https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?q=80&w=600&auto=format&fit=crop" alt="Sketch 4">
+                </div>
+                <div class="artwork-card">
+                    <img src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?q=80&w=600&auto=format&fit=crop" alt="Sketch 5">
+                </div>
+            </div>
+        </section>
+
+        <!-- Wall Painting Section -->
+        <section class="wallpaintings-section">
+            <div class="section-title-block">
+                <h2>WALL PAINTING</h2>
+            </div>
+            
+            <div class="wallpaintings-container">
+                <div class="painting-card">
+                    <img src="https://images.unsplash.com/photo-1549887534-1541e9326642?q=80&w=1200&auto=format&fit=crop" alt="Abstract Mural">
+                </div>
+                <div class="painting-card">
+                    <img src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?q=80&w=1200&auto=format&fit=crop" alt="Cartoon Mural">
+                </div>
+            </div>
+        </section>
+
+        <!-- What I Can Do Section -->
+        <section class="services-section">
+            <div class="section-title-block">
+                <h2>WHAT I CAN DO FOR YOU</h2>
+                <p>I am a digital designer who handles end-to-end product design transforming your ideas into<br>reality with focus at every step, from UX research to UI design.</p>
+            </div>
+            
+            <div class="services-accordion">
+                <div class="accordion-item">
+                    <span>1. User Research & Experience Strategy</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="accordion-item">
+                    <span>2. Wireframing & Prototyping</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="accordion-item">
+                    <span>3. Visual Interface Design</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="accordion-item">
+                    <span>4. Usability Testing & Iteration</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-top">
+                <div class="footer-info-block">
+                    <span class="label">Email :</span>
+                    <a href="mailto:rishadshanu342@gmail.com" class="value underline">rishadshanu342@gmail.com</a>
+                </div>
+                <div class="footer-info-block">
+                    <span class="label">Call Today :</span>
+                    <span class="value">+91 944 715 6342</span>
+                </div>
+                <div class="footer-info-block">
+                    <span class="label">Social :</span>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-grid-overlay"></div>
+                <div class="open-to-work-glow">OPEN TO WORK</div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
